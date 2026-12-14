@@ -27,6 +27,7 @@
 | [**Experiment Lab**](https://github.com/TimoJR3/Experiment-Lab) | A/B-тест от дизайна до вывода: размер выборки и MDE (для +5% к конверсии 13,4% нужно 41 430 пользователей на группу), SRM, CUPED, поправка Холма, z- и t-тесты | Python, SciPy, statsmodels, PostgreSQL, FastAPI |
 | [**Retail Demand & Inventory**](https://github.com/TimoJR3/retail-demand-inventory-analytics) | Прогноз спроса товар × страна: LightGBM точнее лучшего baseline (WMAPE 0,80 против 0,86, RMSE −27%); 10% позиций дают 71% ошибки — их стоит отдать на ручную проверку закупщику | SQL (DuckDB), pandas, LightGBM, Power BI |
 | [**Sales Analytics (Power BI)**](https://github.com/TimoJR3/sales-analytics-powerbi) | Тестовое задание (принято): 6 KPI на DAX, ABC 70/90%, модель «звезда» из 6 таблиц; 279 убыточных заказов съедают 20% прибыли. Все метрики сверены независимым расчётом на Python до копейки | Power BI (DAX, Power Query, PBIP), Python, pytest |
+| [**Атлас каталога — умный поиск**](https://github.com/TimoJR3/iikuznitsa-smart-search) ([демо](https://timojr3.github.io/iikuznitsa-smart-search/)) | Хакатон «ИИкузница», 48 часов: верный первый товар 35% → 96% на 26 проверочных запросах, пустая выдача 46% → 0%. [Проверил вывод статистикой](https://github.com/TimoJR3/iikuznitsa-smart-search/blob/main/analysis/README.md): где выигрыш доказан, где данных мало и какой A/B-тест нужен (от 10 143 поисков на группу). Требования, sequence, ER и OpenAPI — в репозитории | SQL (DuckDB), Python, SciPy, FastAPI, Docker, GitHub Actions |
 
 ## Системный анализ
 
